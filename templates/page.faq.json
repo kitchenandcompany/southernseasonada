@@ -1,1 +1,109 @@
-{"sections":{"main":{"type":"page-faq-template","blocks":{"block-1":{"type":"heading","settings":{"heading":"Orders"}},"block-2":{"type":"question","settings":{}},"block-3":{"type":"question","settings":{}},"block-4":{"type":"question","settings":{}},"block-5":{"type":"heading","settings":{"heading":"Shipping & Returns"}},"block-6":{"type":"question","settings":{}},"block-7":{"type":"question","settings":{}},"block-8":{"type":"question","settings":{}}},"block_order":["block-1","block-2","block-3","block-4","block-5","block-6","block-7","block-8"],"settings":{"title":"Page FAQ Template","subtitle":"<p>Create an amazing FAQ page with a full-width banner</p>","text_position":"center","text_align":"center"}}},"order":["main"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-faq-template",
+      "blocks": {
+        "block-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to Place an Order"
+          }
+        },
+        "block-2": {
+          "type": "question",
+          "settings": {
+            "title": "Order by Phone",
+            "content": "<p>We are available Monday through Friday 9 am to 5 pm EST at 1-800-253-3663.</p>"
+          }
+        },
+        "block-3": {
+          "type": "question",
+          "settings": {
+            "title": "Shipping to Multiple Recipients",
+            "content": "<p>If you are sending gifts to multiple recipients, you are able to on our cart page to select the option to Ship to Multiple Addresses. You do not need to create an account, but it is recommended to be able to keep track of your orders and saved addresses.</p>"
+          }
+        },
+        "block-4": {
+          "type": "question",
+          "settings": {
+            "title": "What Payment Methods Do you Accept?",
+            "content": "<p>We accept all major credits and you can pay with Paypal and Apple Pay for added convenience.</p>"
+          }
+        },
+        "question_tKiaM7": {
+          "type": "question",
+          "settings": {
+            "title": "Can I Buy a Gift Card",
+            "content": "<p><strong>YES! </strong>We offer digital gift cards that are redeemable online-only at this time. Upon purchase the gift card is sent to your email address and you are able to directly send it, at your convenience, to the recipient(s) of your choice.<a href=\"https://southernseason.myshopify.com/products/southern-season-gift-card\" title=\"Our Gift Card can be found here\">Our Gift Card can be found here</a></p>"
+          }
+        },
+        "block-5": {
+          "type": "heading",
+          "settings": {
+            "heading": "Orders"
+          }
+        },
+        "block-6": {
+          "type": "question",
+          "settings": {
+            "title": "How can I change or cancel my order?",
+            "content": "<p>Due to technical restrictions, you are not able to change or cancel your order prior to delivery once it has been confirmed. If you would like to purchase a different item, or no longer wish to receive your order, please return the item you don't want within 30 days of receipt and place a new order if desired. For further assistance, please contact our customer service team at 1-800-253-3663</p>"
+          }
+        },
+        "block-7": {
+          "type": "question",
+          "settings": {
+            "title": "How much are shipping costs?",
+            "content": "<p>All orders ship from Graham, NC and shipping costs are based on the distance, shipping service and items in your cart.</p>"
+          }
+        },
+        "block-8": {
+          "type": "question",
+          "settings": {
+            "title": "Do you offer Free Shipping?",
+            "content": "<p>Sometimes we offer Free Shipping on certain occasions. Products that ship for free will be marked as such.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "block-1",
+        "block-2",
+        "block-3",
+        "block-4",
+        "question_tKiaM7",
+        "block-5",
+        "block-6",
+        "block-7",
+        "block-8"
+      ],
+      "settings": {
+        "wide_display": true,
+        "show_banner": false,
+        "caption_content_background": "original",
+        "pretext": "",
+        "title": "Page FAQ Template",
+        "subtitle": "<p>Create an amazing FAQ page with a full-width banner</p>",
+        "text_position": "center",
+        "text_align": "center",
+        "button1": "",
+        "button1_link": "",
+        "button1_style": "global-button--banner",
+        "button2": "",
+        "button2_link": "",
+        "button2_style": "global-button--banner"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
