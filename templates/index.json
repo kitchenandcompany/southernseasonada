@@ -54,6 +54,7 @@
         },
         "slide_7nPbLW": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "badge": "Thanksgiving is on 11/26",
             "heading": "Thanksgiving HQ",
