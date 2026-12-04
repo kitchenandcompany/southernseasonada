@@ -1059,3 +1059,64 @@ a.ss-ship__pill:hover {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Giftship multi-ship address window.
+   Theme form rules and border-box sizing let the Google map paint outside the dialog. */
+#gsMultishippingPage .gs__ac-modal-backdrop.gs__ac-modal-backdrop--open {
+  overflow: auto;
+}
+
+#gsMultishippingPage .gs__ac-modal {
+  min-width: 0;
+  max-height: calc(100dvh - 48px);
+  overflow: hidden;
+}
+
+#gsMultishippingPage .gs__ac-modal-body,
+#gsMultishippingPage .gs__ac-modal-form {
+  min-width: 0;
+  min-height: 0;
+}
+
+#gsMultishippingPage .gs__ac-modal input[type="text"],
+#gsMultishippingPage .gs__ac-modal input[type="tel"],
+#gsMultishippingPage .gs__ac-modal input[type="search"],
+#gsMultishippingPage .gs__ac-modal input[type="email"],
+#gsMultishippingPage .gs__ac-modal input[type="number"],
+#gsMultishippingPage .gs__ac-modal select,
+#gsMultishippingPage .gs__ac-modal textarea {
+  margin-bottom: 0;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+#gsMultishippingPage .gs__ac-modal-map {
+  position: relative;
+  flex: 0 0 320px;
+  width: 320px;
+  max-width: 320px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+#gsMultishippingPage .gs__ac-modal-map .gm-style {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+#gsMultishippingPage .gs__ac-modal-map .gm-style * {
+  box-sizing: content-box;
+}
+
+#gsMultishippingPage .gs__ac-modal-map img {
+  max-width: none !important;
+}
+
+@media only screen and (max-width: 960px) {
+  #gsMultishippingPage .gs__ac-modal-map {
+    display: none !important;
+  }
+}
