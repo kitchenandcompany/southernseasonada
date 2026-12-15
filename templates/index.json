@@ -257,6 +257,7 @@
     },
     "shipping_deadline": {
       "type": "ss-shipping-deadline",
+      "disabled": true,
       "blocks": {
         "deadline_1": {
           "type": "deadline",
@@ -329,6 +330,7 @@
     "seasons_best",
     "featured_collection_QmPDyN",
     "classic_gifts",
+    "shipping_deadline",
     "warehouse_store"
   ]
 }
