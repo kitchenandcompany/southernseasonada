@@ -12,9 +12,7 @@
 
       <h1 class="ss-deadline-banner__lead" id="{{ heading_id }}">
         {{ section.settings.lead_before | escape }}
-        {%- if section.settings.lead_mark != blank -%}
-          <strong>{{ section.settings.lead_mark | escape }}</strong>
-        {%- endif -%}
+        {%- if section.settings.lead_mark != blank %} <strong>{{ section.settings.lead_mark | escape }}</strong> {% endif -%}
         {{ section.settings.lead_after | escape }}
       </h1>
 
@@ -71,9 +69,7 @@
       {%- endif -%}
       <h2 class="ss-deadline-banner__hours-title" id="{{ hours_id }}">
         {{ section.settings.hours_heading | escape }}
-        {%- if section.settings.hours_heading_mark != blank -%}
-          <span>{{ section.settings.hours_heading_mark | escape }}</span>
-        {%- endif -%}
+        {%- if section.settings.hours_heading_mark != blank %} <span>{{ section.settings.hours_heading_mark | escape }}</span>{% endif -%}
       </h2>
       {%- if section.settings.hours_through != blank -%}
         <p class="ss-deadline-banner__through">{{ section.settings.hours_through | escape }}</p>
