@@ -1,0 +1,223 @@
+{%- liquid
+  assign heading_id = 'ss-deadline-heading-' | append: section.id
+  assign hours_id = 'ss-hours-heading-' | append: section.id
+-%}
+
+<section class="ss-deadline-banner" aria-label="{{ section.settings.kicker | escape }}">
+  <div class="ss-deadline-banner__ship">
+    <div class="ss-deadline-banner__inner">
+      {%- if section.settings.kicker != blank -%}
+        <p class="ss-deadline-banner__kicker">{{ section.settings.kicker | escape }}</p>
+      {%- endif -%}
+
+      <h1 class="ss-deadline-banner__lead" id="{{ heading_id }}">
+        {{ section.settings.lead_before | escape }}
+        {%- if section.settings.lead_mark != blank -%}
+          <strong>{{ section.settings.lead_mark | escape }}</strong>
+        {%- endif -%}
+        {{ section.settings.lead_after | escape }}
+      </h1>
+
+      {%- if section.settings.standard_label != blank -%}
+        <p class="ss-deadline-banner__standard">{{ section.settings.standard_label | escape }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.dates != blank -%}
+        <ul class="ss-deadline-banner__dates">
+          {%- assign date_rows = section.settings.dates | newline_to_br | replace: '<br />', '<br>' | split: '<br>' -%}
+          {%- for row in date_rows -%}
+            {%- assign row_clean = row | strip -%}
+            {%- if row_clean != blank -%}
+              {%- assign parts = row_clean | split: '|' -%}
+              <li>
+                <p class="ss-deadline-banner__date">{{ parts[0] | strip | escape }}</p>
+                {%- if parts.size > 1 -%}
+                  <p class="ss-deadline-banner__region">{{ parts[1] | strip | escape }}</p>
+                {%- endif -%}
+              </li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+
+      {%- if section.settings.express != blank -%}
+        <ul class="ss-deadline-banner__express">
+          {%- assign express_rows = section.settings.express | newline_to_br | replace: '<br />', '<br>' | split: '<br>' -%}
+          {%- for row in express_rows -%}
+            {%- assign row_clean = row | strip -%}
+            {%- if row_clean != blank -%}
+              {%- assign parts = row_clean | split: '|' -%}
+              <li>
+                {{ parts[0] | strip | escape }}
+                {%- if parts.size > 1 -%}
+                  <strong>{{ parts[1] | strip | escape }}</strong>
+                {%- endif -%}
+              </li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+
+      {%- if section.settings.button_label != blank and section.settings.button_link != blank -%}
+        <a class="ss-deadline-banner__button" href="{{ section.settings.button_link }}">{{ section.settings.button_label | escape }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+
+  <div class="ss-deadline-banner__hours" aria-labelledby="{{ hours_id }}">
+    <div class="ss-deadline-banner__inner">
+      {%- if section.settings.hours_kicker != blank -%}
+        <p class="ss-deadline-banner__kicker">{{ section.settings.hours_kicker | escape }}</p>
+      {%- endif -%}
+      <h2 class="ss-deadline-banner__hours-title" id="{{ hours_id }}">
+        {{ section.settings.hours_heading | escape }}
+        {%- if section.settings.hours_heading_mark != blank -%}
+          <span>{{ section.settings.hours_heading_mark | escape }}</span>
+        {%- endif -%}
+      </h2>
+      {%- if section.settings.hours_through != blank -%}
+        <p class="ss-deadline-banner__through">{{ section.settings.hours_through | escape }}</p>
+      {%- endif -%}
+      <ul class="ss-deadline-banner__hours-grid">
+        <li>
+          <p class="ss-deadline-banner__hours-label">{{ section.settings.hours_week_label | escape }}</p>
+          <p class="ss-deadline-banner__hours-time">{{ section.settings.hours_week_time | escape }}</p>
+        </li>
+        <li>
+          <p class="ss-deadline-banner__hours-label">{{ section.settings.hours_sunday_label | escape }}</p>
+          <p class="ss-deadline-banner__hours-time">{{ section.settings.hours_sunday_time | escape }}</p>
+        </li>
+      </ul>
+      {%- if section.settings.hours_address != blank -%}
+        <p class="ss-deadline-banner__address">{{ section.settings.hours_address | escape }}</p>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Deadline banner",
+  "class": "shopify-section--ss-deadline-banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Deadline label",
+      "default": "Holiday shipping deadlines"
+    },
+    {
+      "type": "text",
+      "id": "lead_before",
+      "label": "Lead, before the time",
+      "default": "Order by"
+    },
+    {
+      "type": "text",
+      "id": "lead_mark",
+      "label": "Lead time",
+      "default": "2 PM EST"
+    },
+    {
+      "type": "text",
+      "id": "lead_after",
+      "label": "Lead, after the time",
+      "default": "for Christmas delivery"
+    },
+    {
+      "type": "text",
+      "id": "standard_label",
+      "label": "Standard shipping label",
+      "default": "Standard shipping"
+    },
+    {
+      "type": "textarea",
+      "id": "dates",
+      "label": "Standard dates",
+      "info": "One per line: date, a vertical bar, then the region. Example: Dec 16|Nationwide",
+      "default": "Dec 16|Nationwide\nDec 18|Midwest\nDec 20|East Coast\nDec 22|NC · SC · VA"
+    },
+    {
+      "type": "textarea",
+      "id": "express",
+      "label": "Express dates",
+      "info": "One per line: service, a vertical bar, then the date. Example: UPS 2-Day Air|Dec 22",
+      "default": "UPS 2-Day Air|Dec 22\nUPS Next Day Air|Dec 23"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Shop Holiday Gifts"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Warehouse hours"
+    },
+    {
+      "type": "text",
+      "id": "hours_kicker",
+      "label": "Hours label",
+      "default": "Warehouse store"
+    },
+    {
+      "type": "text",
+      "id": "hours_heading",
+      "label": "Hours heading",
+      "default": "Store"
+    },
+    {
+      "type": "text",
+      "id": "hours_heading_mark",
+      "label": "Hours heading accent",
+      "default": "Hours"
+    },
+    {
+      "type": "text",
+      "id": "hours_through",
+      "label": "Hours note",
+      "default": "Open every day through Christmas Eve"
+    },
+    {
+      "type": "text",
+      "id": "hours_week_label",
+      "label": "Weekday label",
+      "default": "Monday – Saturday"
+    },
+    {
+      "type": "text",
+      "id": "hours_week_time",
+      "label": "Weekday hours",
+      "default": "10 am – 6 pm"
+    },
+    {
+      "type": "text",
+      "id": "hours_sunday_label",
+      "label": "Sunday label",
+      "default": "Sunday"
+    },
+    {
+      "type": "text",
+      "id": "hours_sunday_time",
+      "label": "Sunday hours",
+      "default": "12 pm – 5 pm"
+    },
+    {
+      "type": "text",
+      "id": "hours_address",
+      "label": "Address",
+      "default": "1125 Jay Lane, Graham, NC 27253"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Deadline banner"
+    }
+  ]
+}
+{% endschema %}

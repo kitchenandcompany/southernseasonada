@@ -1120,3 +1120,276 @@ a.ss-ship__pill:hover {
     display: none !important;
   }
 }
+
+/* Full-width holiday deadline and warehouse hours */
+
+.shopify-section--ss-deadline-banner,
+.ss-deadline-banner {
+  width: 100%;
+  align-self: stretch;
+  background: transparent;
+  color: #ffffff;
+  text-align: center;
+}
+
+.ss-deadline-banner__inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.ss-deadline-banner__ship {
+  padding: 48px 0 40px;
+  background: #166348;
+}
+
+.ss-deadline-banner__hours {
+  margin-top: 18px;
+  padding: 36px 0 42px;
+  background: #166348;
+}
+
+.ss-deadline-banner__kicker {
+  margin: 0;
+  font-family: var(--ss-font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #DEB868;
+}
+
+.ss-deadline-banner h1.ss-deadline-banner__lead {
+  margin: 12px 0 0;
+  padding: 0;
+  font-family: var(--ss-font-subtitle);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #ffffff;
+}
+
+.ss-deadline-banner__lead strong {
+  font-family: var(--ss-font-display);
+  font-style: normal;
+  font-weight: 800;
+  color: #DEB868;
+}
+
+.ss-deadline-banner__standard {
+  margin: 28px 0 16px;
+  font-family: var(--ss-font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #CFE0D6;
+}
+
+.ss-deadline-banner__dates,
+.ss-deadline-banner__express,
+.ss-deadline-banner__hours-grid {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ss-deadline-banner__dates {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.ss-deadline-banner__dates li {
+  padding: 4px 12px;
+}
+
+.ss-deadline-banner__dates li + li {
+  border-left: 1px solid #DEB868;
+}
+
+.ss-deadline-banner__date {
+  margin: 0;
+  font-family: var(--ss-font-display);
+  font-weight: 800;
+  font-size: 42px;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.ss-deadline-banner__region {
+  margin: 10px 0 0;
+  font-family: var(--ss-font-body);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #DEB868;
+}
+
+.ss-deadline-banner__express {
+  grid-template-columns: 1fr 1fr;
+  max-width: 760px;
+  margin: 28px auto 0;
+  padding-top: 22px;
+  border-top: 1px solid #DEB868;
+}
+
+.ss-deadline-banner__express li {
+  margin: 0;
+  padding: 0 16px;
+  font-family: var(--ss-font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.ss-deadline-banner__express li + li {
+  border-left: 1px solid #DEB868;
+}
+
+.ss-deadline-banner__express strong {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--ss-font-display);
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #DEB868;
+}
+
+.ss-deadline-banner__button {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 15px 32px;
+  background: #E41837;
+  border-radius: 3px;
+  font-family: var(--ss-font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.ss-deadline-banner__button:hover,
+.ss-deadline-banner__button:focus {
+  filter: brightness(0.92);
+  color: #ffffff;
+}
+
+.ss-deadline-banner h2.ss-deadline-banner__hours-title {
+  margin: 8px 0 0;
+  padding: 0;
+  font-family: var(--ss-font-display);
+  font-weight: 800;
+  font-size: 42px;
+  line-height: 1.1;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #ffffff;
+}
+
+.ss-deadline-banner__hours-title span {
+  color: #DEB868;
+}
+
+.ss-deadline-banner__through {
+  display: inline-block;
+  margin: 18px 0 0;
+  padding: 12px 22px;
+  border: 1px solid #DEB868;
+  font-family: var(--ss-font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #DEB868;
+}
+
+.ss-deadline-banner__hours-grid {
+  grid-template-columns: 1fr 1fr;
+  max-width: 720px;
+  margin: 22px auto 0;
+}
+
+.ss-deadline-banner__hours-grid li + li {
+  border-left: 1px solid #DEB868;
+}
+
+.ss-deadline-banner__hours-label {
+  margin: 0;
+  font-family: var(--ss-font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #CFE0D6;
+}
+
+.ss-deadline-banner__hours-time {
+  margin: 8px 0 0;
+  font-family: var(--ss-font-display);
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.ss-deadline-banner__address {
+  margin: 22px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #DEB868;
+  font-family: var(--ss-font-body);
+  font-size: 15px;
+  line-height: 1.4;
+  color: #ffffff;
+}
+
+@media only screen and (max-width: 798px) {
+  .ss-deadline-banner__ship {
+    padding: 32px 0 28px;
+  }
+
+  .ss-deadline-banner h1.ss-deadline-banner__lead {
+    font-size: 24px;
+  }
+
+  .ss-deadline-banner__dates,
+  .ss-deadline-banner__express,
+  .ss-deadline-banner__hours-grid {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 16px;
+  }
+
+  .ss-deadline-banner__dates li:nth-child(odd),
+  .ss-deadline-banner__express li:nth-child(odd),
+  .ss-deadline-banner__hours-grid li:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .ss-deadline-banner__date {
+    font-size: 30px;
+  }
+
+  .ss-deadline-banner__region {
+    font-size: 16px;
+    letter-spacing: 0.04em;
+  }
+
+  .ss-deadline-banner h2.ss-deadline-banner__hours-title,
+  .ss-deadline-banner__express strong,
+  .ss-deadline-banner__hours-time {
+    font-size: 26px;
+  }
+
+  .ss-deadline-banner__through {
+    letter-spacing: 0.08em;
+  }
+}
