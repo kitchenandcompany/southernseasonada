@@ -1266,22 +1266,35 @@ a.ss-ship__pill:hover {
 .ss-deadline-banner__button {
   display: inline-block;
   margin-top: 32px;
-  padding: 15px 32px;
-  background: #E41837;
+  padding: 16px 36px;
+  background: #F6EEDE;
   border-radius: 3px;
   font-family: var(--ss-font-body);
-  font-size: 13px;
+  font-size: 20px;
   font-weight: 700;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
   text-transform: uppercase;
-  color: #ffffff;
+  color: #0E553C;
   text-decoration: none;
 }
 
-.ss-deadline-banner__button:hover,
-.ss-deadline-banner__button:focus {
-  filter: brightness(0.92);
-  color: #ffffff;
+.ss-deadline-banner a.ss-deadline-banner__button:hover,
+.ss-deadline-banner a.ss-deadline-banner__button:focus,
+.ss-deadline-banner a.ss-deadline-banner__button:visited {
+  background: #F6EEDE;
+  color: #0E553C;
+  filter: none;
+}
+
+.ss-deadline-banner a.ss-deadline-banner__button:hover,
+.ss-deadline-banner a.ss-deadline-banner__button:focus {
+  background: #ffffff;
+}
+
+.ss-deadline-banner__button:focus-visible {
+  outline: 3px solid #F6EEDE;
+  outline-offset: 3px;
 }
 
 .ss-deadline-banner h2.ss-deadline-banner__hours-title {
