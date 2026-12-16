@@ -29,6 +29,8 @@
         "hours_week_time": "10 am – 6 pm",
         "hours_sunday_label": "Sunday",
         "hours_sunday_time": "12 pm – 5 pm",
+        "hours_eve_label": "Christmas Eve",
+        "hours_eve_time": "9 am – 5 pm",
         "hours_address": "1125 Jay Lane, Graham, NC 27253"
       }
     },

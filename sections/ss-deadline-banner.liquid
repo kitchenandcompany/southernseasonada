@@ -83,6 +83,12 @@
           <p class="ss-deadline-banner__hours-label">{{ section.settings.hours_sunday_label | escape }}</p>
           <p class="ss-deadline-banner__hours-time">{{ section.settings.hours_sunday_time | escape }}</p>
         </li>
+        {%- if section.settings.hours_eve_time != blank -%}
+          <li>
+            <p class="ss-deadline-banner__hours-label">{{ section.settings.hours_eve_label | escape }}</p>
+            <p class="ss-deadline-banner__hours-time">{{ section.settings.hours_eve_time | escape }}</p>
+          </li>
+        {%- endif -%}
       </ul>
       {%- if section.settings.hours_address != blank -%}
         <p class="ss-deadline-banner__address">{{ section.settings.hours_address | escape }}</p>
@@ -202,6 +208,18 @@
       "id": "hours_sunday_time",
       "label": "Sunday hours",
       "default": "12 pm – 5 pm"
+    },
+    {
+      "type": "text",
+      "id": "hours_eve_label",
+      "label": "Christmas Eve label",
+      "default": "Christmas Eve"
+    },
+    {
+      "type": "text",
+      "id": "hours_eve_time",
+      "label": "Christmas Eve hours",
+      "default": "9 am – 5 pm"
     },
     {
       "type": "text",

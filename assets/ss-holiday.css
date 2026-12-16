@@ -1327,8 +1327,8 @@ a.ss-ship__pill:hover {
 }
 
 .ss-deadline-banner__hours-grid {
-  grid-template-columns: 1fr 1fr;
-  max-width: 720px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 980px;
   margin: 22px auto 0;
 }
 
@@ -1375,15 +1375,24 @@ a.ss-ship__pill:hover {
   }
 
   .ss-deadline-banner__dates,
-  .ss-deadline-banner__express,
-  .ss-deadline-banner__hours-grid {
+  .ss-deadline-banner__express {
     grid-template-columns: 1fr 1fr;
     row-gap: 16px;
   }
 
+  .ss-deadline-banner__hours-grid {
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+  }
+
+  .ss-deadline-banner__hours-grid li + li {
+    border-left: 0;
+    padding-top: 14px;
+    border-top: 1px solid #DEB868;
+  }
+
   .ss-deadline-banner__dates li:nth-child(odd),
-  .ss-deadline-banner__express li:nth-child(odd),
-  .ss-deadline-banner__hours-grid li:nth-child(odd) {
+  .ss-deadline-banner__express li:nth-child(odd) {
     border-left: 0;
   }
 
