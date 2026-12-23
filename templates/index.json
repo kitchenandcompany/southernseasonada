@@ -2,7 +2,7 @@
  * ------------------------------------------------------------
  * IMPORTANT: The contents of this file are auto-generated.
  *
- * This file may be updated by the Shopify admin theme editor.
+ * This file may be updated by the Shopify admin theme editor
  * or related systems. Please exercise caution as any changes
  * made to this file may be overwritten.
  * ------------------------------------------------------------
@@ -245,7 +245,6 @@
     },
     "shipping_deadline": {
       "type": "ss-shipping-deadline",
-      "disabled": true,
       "blocks": {
         "deadline_1": {
           "type": "deadline",
@@ -274,6 +273,7 @@
         "deadline_2",
         "deadline_3"
       ],
+      "disabled": true,
       "settings": {
         "eyebrow": "Holiday Shipping Deadline",
         "heading": "Order by",
@@ -315,8 +315,8 @@
     "deadline_banner",
     "ss_hero",
     "shop_by_category",
-    "seasons_best",
     "featured_collection_QmPDyN",
+    "seasons_best",
     "classic_gifts",
     "shipping_deadline",
     "warehouse_store"
