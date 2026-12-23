@@ -1452,3 +1452,15 @@ a.ss-ship__pill:hover {
     letter-spacing: 0.08em;
   }
 }
+
+@media only screen and (max-width: 520px) {
+  .ss-deadline-banner__schedule li {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .ss-deadline-banner__schedule .ss-deadline-banner__hours-time {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+}
