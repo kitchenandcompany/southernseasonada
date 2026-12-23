@@ -12,25 +12,11 @@
     "deadline_banner": {
       "type": "ss-deadline-banner",
       "settings": {
-        "kicker": "Holiday shipping deadlines",
-        "lead_before": "Order by",
-        "lead_mark": "2 PM EST",
-        "lead_after": "for Christmas delivery",
-        "standard_label": "Standard shipping",
-        "dates": "Dec 16|Nationwide\nDec 18|Midwest\nDec 20|East Coast\nDec 22|NC · SC · VA",
-        "express": "UPS 2-Day Air|Dec 22\nUPS Next Day Air|Dec 23",
-        "button_label": "Shop Holiday Gifts",
-        "button_link": "shopify://collections/holiday",
         "hours_kicker": "Warehouse store",
         "hours_heading": "Store",
         "hours_heading_mark": "Hours",
-        "hours_through": "Open every day through Christmas Eve",
-        "hours_week_label": "Monday – Saturday",
-        "hours_week_time": "10 am – 6 pm",
-        "hours_sunday_label": "Sunday",
-        "hours_sunday_time": "12 pm – 5 pm",
-        "hours_eve_label": "Christmas Eve",
-        "hours_eve_time": "9 am – 5 pm",
+        "hours_schedule": "Christmas Eve · Dec 24|9 am – 5 pm\nSaturday · Dec 26|10 am – 6 pm\nSunday · Dec 27|12 pm – 5 pm\nDec 28 – Dec 30|10 am – 6 pm\nNew Year's Eve · Dec 31|10 am – 5 pm\nNew Year's Day · Jan 1|10 am – 5 pm",
+        "hours_after": "Open Thursday – Saturday, 10 am – 6 pm, after New Year's Day",
         "hours_address": "1125 Jay Lane, Graham, NC 27253"
       }
     },
