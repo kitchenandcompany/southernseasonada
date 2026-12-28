@@ -185,7 +185,12 @@
   object-fit: cover;
 }
 
+.ss-hero:has(.ss-hero__media--contain) {
+  min-height: 485px;
+}
+
 .ss-hero__media--contain {
+  min-height: 485px;
   background: var(--ss-hero-bg, #F6EEDE);
 }
 
