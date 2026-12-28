@@ -36,7 +36,7 @@
             "button1_label": "Shop Famous Flavors",
             "button1_link": "shopify://products/famous-flavors",
             "button2_label": "See the gifts",
-            "button2_link": "shopify://collections/classic-gifts",
+            "button2_link": "shopify://collections/all-gift-baskets",
             "background_color": "#f6eede",
             "text_color": "#30302f",
             "button_color": "#0e553c",
@@ -185,25 +185,6 @@
         "custom_css": ""
       }
     },
-    "seasons_best": {
-      "type": "featured-collection",
-      "name": "Season's Best",
-      "settings": {
-        "eyebrow": "Holiday",
-        "title": "Season’s Best",
-        "collection_description": false,
-        "collection_view_all": true,
-        "view_all_label": "Shop All Season’s Best",
-        "collection": "seasons-best",
-        "collection_style": "slider",
-        "products_per": 5,
-        "products_limit": 10,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "css_class": "ss-band ss-band--cream",
-        "custom_css": ""
-      }
-    },
     "featured_collection_QmPDyN": {
       "type": "featured-collection",
       "name": "Season's Best",
@@ -217,6 +198,25 @@
         "collection_style": "slider",
         "products_per": 5,
         "products_limit": 18,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "css_class": "ss-band ss-band--cream",
+        "custom_css": ""
+      }
+    },
+    "seasons_best": {
+      "type": "featured-collection",
+      "name": "Season's Best",
+      "settings": {
+        "eyebrow": "Holiday",
+        "title": "Season’s Best",
+        "collection_description": false,
+        "collection_view_all": true,
+        "view_all_label": "Shop All Season’s Best",
+        "collection": "seasons-best",
+        "collection_style": "slider",
+        "products_per": 5,
+        "products_limit": 10,
         "padding_top": 0,
         "padding_bottom": 0,
         "css_class": "ss-band ss-band--cream",
