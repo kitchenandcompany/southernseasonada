@@ -185,6 +185,15 @@
   object-fit: cover;
 }
 
+.ss-hero__media--contain {
+  background: var(--ss-hero-bg, #F6EEDE);
+}
+
+.ss-hero .ss-hero__img--contain {
+  object-fit: contain;
+  padding: 18px 28px;
+}
+
 .ss-hero .ss-btn--primary,
 .ss-hero .ss-btn--primary:visited {
   background: var(--ss-hero-btn-bg, #0E553C);

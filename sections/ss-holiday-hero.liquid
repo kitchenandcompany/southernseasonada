@@ -20,6 +20,7 @@
     {%- for block in section.blocks -%}
       {%- liquid
         assign image = block.settings.image
+        assign image_asset = block.settings.image_asset
         assign heading_tag = 'h2'
         if forloop.first
           assign heading_tag = 'h1'
@@ -71,8 +72,17 @@
           {%- endif -%}
         </div>
 
-        <div class="ss-hero__media">
-          {%- if image != blank -%}
+        <div class="ss-hero__media{% if image_asset != blank %} ss-hero__media--contain{% endif %}">
+          {%- if image_asset != blank -%}
+            <img
+              class="ss-hero__img ss-hero__img--contain"
+              src="{{ image_asset | asset_url }}"
+              alt="{{ block.settings.heading | escape }}"
+              width="1400"
+              height="1400"
+              {% if forloop.first %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %}
+            >
+          {%- elsif image != blank -%}
             {%- if forloop.first -%}
               {{
                 image
@@ -306,6 +316,12 @@
           "id": "image",
           "label": "Image",
           "info": "Landscape photo, at least 1800px wide. Set the alt text on the image in Files."
+        },
+        {
+          "type": "text",
+          "id": "image_asset",
+          "label": "Theme image file",
+          "info": "Optional. A file in the theme assets folder, used when the image picker is empty. Silo images are shown whole, without cropping."
         },
         {
           "type": "select",
