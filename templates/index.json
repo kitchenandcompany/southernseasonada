@@ -132,9 +132,9 @@
         "promo_4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Cakes.png",
-            "link": "shopify://collections/holiday-cakes",
-            "title": "Holiday Cakes",
+            "image": "shopify://shop_images/Caked2.jpg",
+            "link": "shopify://collections/cakes-pies",
+            "title": "Cakes",
             "text": "",
             "button_label": "SHOP NOW"
           }
@@ -152,9 +152,9 @@
         "promo_6": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/chctg.png",
-            "link": "shopify://collections/christmas-chocolates-truffles",
-            "title": "Chocolates & More",
+            "image": "shopify://shop_images/totally-bamboo-origin-series-north-carolina-shaped-cutting-serving-board-wood-cutting-boards-3399790.jpg",
+            "link": "shopify://collections/north-carolina-gifts-1",
+            "title": "North Carolina Gifts",
             "text": "",
             "button_label": "SHOP NOW"
           }
