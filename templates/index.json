@@ -11,6 +11,7 @@
   "sections": {
     "deadline_banner": {
       "type": "ss-deadline-banner",
+      "disabled": true,
       "settings": {
         "hours_kicker": "Warehouse store",
         "hours_heading": "Store",
@@ -294,13 +295,13 @@
         "address": "1125 Jay Lane\nGraham, NC 27253",
         "phone": "1-800-253-3663",
         "email": "",
-        "hours_mon": "10 am – 6 pm",
-        "hours_tue": "10 am – 6 pm",
-        "hours_wed": "10 am - 6 pm",
+        "hours_mon": "Closed",
+        "hours_tue": "Closed",
+        "hours_wed": "Closed",
         "hours_thu": "10 am – 6 pm",
         "hours_fri": "10 am – 6 pm",
         "hours_sat": "10 am – 6 pm",
-        "hours_sun": "12 - 5 pm",
+        "hours_sun": "Closed",
         "map_address": "Southern Season, 1125 Jay Lane, Graham, NC 27253",
         "zoom_level": 16,
         "map_height": 320,
