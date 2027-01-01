@@ -142,9 +142,9 @@
         "promo_5": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/International.png",
-            "link": "shopify://collections/christmas-cookies-cakes-european-treats",
-            "title": "International Treats",
+            "image": "shopify://shop_images/fruitm.jpg",
+            "link": "shopify://collections/chocolate-dipped-fruit",
+            "title": "Chocolate Dipped Fruit",
             "text": "",
             "button_label": "SHOP NOW"
           }
