@@ -207,6 +207,7 @@
     },
     "seasons_best": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "Season's Best",
       "settings": {
         "eyebrow": "Holiday",
